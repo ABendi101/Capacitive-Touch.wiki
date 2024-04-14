@@ -6,7 +6,7 @@ In this project I interfaced a TTP223B capacitive touch chip with an Arduino Uno
 
 The general purpose of this project was to learn about how a specific type of capacitive touch chip worked. This way I could share the knoledge with my class who can then go on to use the chip with a little idea of what it does and it's uses. Other projects may incorperate the use of this device and therefore makes the purpose important.
 
-## Aplications:
+## Applications:
 
 The applications of the capacitive touch sensor are endless since it essentially works like a button. Reasons this outperforms other types of buttons is due to it's stability. For example, capacitive touch sensors dont need to be debounced. This is great because you don't need to worry about adding more code to debug bouncing. Furthermore, you don't have to worry about button mashing breaking the circuit or button. With normal buttons quick agressive pressing of the button can cause damage to the circuit due to the mechanical movement of the button, for capacitive touc sensors there is no mechanical movement to you mitigate this risk.
 
