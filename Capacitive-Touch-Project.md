@@ -11,5 +11,9 @@ The applications of the capacitive touch sensor are endless since it essentially
 ## Construction:
 
 The set up of the wiring system is fairly straight forward. This is due to the fact that the TTP223B is an extremely easy chip to use. It only needed a 5v power source, a ground wire and then the signal wire to an input on the Arduino Uno.
+![https://images.squarespace-cdn.com/content/v1/59b037304c0dbfb092fbe894/1537568778093-6EUD9J1R9FBR5UJDBLIP/arduino_capacitive_touch_wiring.png](https://images.squarespace-cdn.com/content/v1/59b037304c0dbfb092fbe894/1537568778093-6EUD9J1R9FBR5UJDBLIP/arduino_capacitive_touch_wiring.png)
 
-## Conclusion:
+
+## Demo:
+
+This link shows you what is to be expected from this set up with the code:
