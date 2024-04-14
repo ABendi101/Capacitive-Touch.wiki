@@ -2,7 +2,9 @@
 
 In this project I interfaced a TTP223B capacitive touch chip with an Arduino Uno R3. I will be explaining the different areas of the journey in completing this project. As a quick overview, these are the main things I'll be talking about purpose, applications, construction of the System, and conclusion.
 
-## Purpose:
+## Purpose. 
+
+The general purpose of this project was to learn about how a specific type of capacitive touch chip worked. This way I could share the knoledge with my class who can then go on to use the chip with a little idea of what it does and it's uses. Other projects may incorperate the use of this device and therefore makes the purpose important.
 
 ## Aplications:
 
@@ -16,4 +18,4 @@ The set up of the wiring system is fairly straight forward. This is due to the f
 
 ## Demo:
 
-This link shows you what is to be expected from this set up with the code:
+This link shows you what is to be expected from this set up with the code: https://youtube.com/shorts/AVN8_Hl2YfY
