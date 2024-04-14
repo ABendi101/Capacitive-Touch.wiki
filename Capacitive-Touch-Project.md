@@ -15,6 +15,10 @@ The applications of the capacitive touch sensor are endless since it essentially
 The set up of the wiring system is fairly straight forward. This is due to the fact that the TTP223B is an extremely easy chip to use. It only needed a 5v power source, a ground wire and then the signal wire to an input on the Arduino Uno.
 ![https://images.squarespace-cdn.com/content/v1/59b037304c0dbfb092fbe894/1537568778093-6EUD9J1R9FBR5UJDBLIP/arduino_capacitive_touch_wiring.png](https://images.squarespace-cdn.com/content/v1/59b037304c0dbfb092fbe894/1537568778093-6EUD9J1R9FBR5UJDBLIP/arduino_capacitive_touch_wiring.png)
 
+As you can see the building of the coponents is fairly straight forward. The code is also fairly easy to understand.
+
+The main() function constantly calls the button() function. This function just check the sensor's output. If the sensor is HIGH then there io someone touching the sensor. From here the main() function will call the Light() function. This function will activate or deactivate the LED light depending on the input it is given.
+
 
 ## Demo:
 
