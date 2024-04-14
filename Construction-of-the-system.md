@@ -1,1 +1,2 @@
 The set up of the wiring system is fairly straight forward. This is due to the fact that the TTP223B is an extremely easy chip to use. It only needed a 5v power source, a ground wire and then the signal wire to an input on the Arduino Uno.
+![](https://images.app.goo.gl/EGADfahjUV7sBPJ36)
